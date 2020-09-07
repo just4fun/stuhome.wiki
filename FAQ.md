@@ -4,7 +4,9 @@
 
 > 不是。目前 App Store 里面的两款 iOS 河畔客户端（截止 2018.1.1），均为独立开发者开发的第三方客户端。如果是学校官方版本，描述中会加上星辰工作室之类的字样。目前 Android 有星辰工作室出品的官方版本。
 
-> 关于官方推荐的所有客户端请参考：http://bbs.uestc.edu.cn/forum.php?mod=viewthread&tid=1554255
+> 关于官方推荐的所有客户端请参考：
+> * https://bbs.uestc.edu.cn/forum.php?mod=viewthread&tid=1554255
+> * https://bbs.uestc.edu.cn/forum.php?mod=viewthread&tid=1812091
 
 ### 为什么有些时候 App 刷不出任何数据，也无法登陆？
 
